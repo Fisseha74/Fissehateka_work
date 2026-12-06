@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fisseha Teka Hailu | Senior Hydrogeologist & Water Resources Specialist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0F2942',
+            navyLight: '#173A5E',
+            tealHydro: '#0D7377',
+            tealLight: '#14919B',
+            sand: '#F4EFE6',
+            sandDark: '#E6DEC8',
+            charcoal: '#1E293B',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #1E293B;
+      background-color: #FFFFFF;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .topographic-pattern {
+      background-color: #0F2942;
+      background-image: radial-gradient(rgba(20, 145, 155, 0.16) 1px, transparent 1px),
+                        radial-gradient(rgba(244, 239, 230, 0.06) 1px, #0F2942 1px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F4EFE6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #0D7377;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0F2942;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-tealHydro selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand / Identity -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center font-mono-tech font-bold text-sm tracking-tight shadow-sm group-hover:bg-tealHydro transition-colors">
+            FTH
+          </div>
+          <div>
+            <div class="font-bold text-navy text-sm sm:text-base leading-tight">Fisseha Teka Hailu</div>
+            <div class="text-xs text-tealHydro font-medium">Senior Hydrogeologist • Grade III</div>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="#profile" class="hover:text-tealHydro transition-colors">Executive Profile</a>
+          <a href="#timeline" class="hover:text-tealHydro transition-colors">Career Timeline</a>
+          <a href="#projects" class="hover:text-tealHydro transition-colors flex items-center gap-1.5">
+            <span>122-Project Directory</span>
+            <span class="px-1.5 py-0.5 text-[11px] font-mono-tech bg-tealHydro/10 text-tealHydro rounded-md font-semibold">122</span>
+          </a>
+          <a href="#credentials" class="hover:text-tealHydro transition-colors">Technical Stack</a>
+          <a href="#endorsements" class="hover:text-tealHydro transition-colors">Endorsements</a>
+          <a href="#contact" class="px-4 py-2.5 rounded-xl bg-navy text-white hover:bg-tealHydro transition-colors shadow-sm">
+            Consultation Inquiry
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-navy hover:bg-sand transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#profile" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sand">Executive Profile</a>
+      <a href="#timeline" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sand">Career Timeline</a>
+      <a href="#projects" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-tealHydro bg-tealHydro/5 font-semibold">122-Project Directory</a>
+      <a href="#credentials" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sand">Technical Stack &amp; Credentials</a>
+      <a href="#endorsements" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sand">Endorsements &amp; Training</a>
+      <a href="#contact" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-white bg-navy text-center mt-2">Consultation Inquiry</a>
+    </div>
+  </header>
+
+  <!-- Hero & Executive Profile -->
+  <section id="top" class="topographic-pattern text-white relative overflow-hidden">
+    <div id="profile" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-medium text-sand">
+            <span class="w-2 h-2 rounded-full bg-tealLight animate-pulse"></span>
+            <span>MSc in Hydrogeology</span>
+            <span class="opacity-40">|</span>
+            <span class="font-mono-tech">Professional Hydrogeologist Grade III (Reg. PHCO/1236)</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">
+            Fisseha Teka Hailu
+            <span class="block text-xl sm:text-2xl lg:text-3xl font-semibold text-tealLight mt-2">
+              Senior Hydrogeologist &amp; Water Resources Specialist
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-3xl">
+            <strong class="text-white font-semibold">23+ Years</strong> leading groundwater resource assessment, Managed Aquifer Recharge (MAR), deep borehole drilling supervision (<strong class="text-white font-semibold">100+ wells up to 300m</strong>), and World Bank procurement governance across Ethiopia. Currently serving as Senior Hydrogeologist &amp; Project Implementing Team (PIT) Member at the <strong class="text-white font-semibold">Ministry of Water and Energy (MoWE)</strong> under the World Bank–financed <strong class="text-white font-semibold">Horn of Africa Groundwater for Resilience Project (HoA-GW4RP / P174867)</strong>.
+          </p>
+
+          <!-- Core Competency Pills -->
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="px-3 py-1.5 rounded-xl bg-navyLight border border-white/15 text-xs font-medium text-sand">Component 1.2 Water Resources Management</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navyLight border border-white/15 text-xs font-medium text-sand">Managed Aquifer Recharge (MAR)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navyLight border border-white/15 text-xs font-medium text-sand">Geophysical Surveys (VES/ERT/TEM/Downhole)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navyLight border border-white/15 text-xs font-medium text-sand">Pumping Test Hydraulics &amp; MODFLOW</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navyLight border border-white/15 text-xs font-medium text-sand">World Bank ESF/POM &amp; QCBS Governance</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navyLight border border-white/15 text-xs font-medium text-sand">FIDIC Contract Administration</span>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#projects" class="px-6 py-3.5 rounded-xl bg-tealHydro hover:bg-tealLight text-white font-semibold text-sm shadow-lg transition-all flex items-center gap-2">
+              <span>Explore 122-Project Directory</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+            <a href="#contact" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm transition-all">
+              Request Full CV / Consultation
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Snapshot Card -->
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-6 space-y-5 shadow-xl">
+            <div class="flex items-center justify-between border-b border-white/15 pb-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-tealLight font-semibold">Current Mandate</p>
+                <p class="text-base font-bold text-white mt-0.5">Senior Hydrogeologist (PIT)</p>
+                <p class="text-xs text-slate-300">Ministry of Water and Energy (MoWE)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-tealHydro/30 border border-tealLight/40 text-xs font-mono-tech text-tealLight">
+                Active
+              </span>
+            </div>
+
+            <div class="space-y-3 text-sm">
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-tealLight mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span class="text-slate-200">Addis Ababa, Ethiopia (Nationwide Field Deployment)</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-tealLight shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                <a href="tel:+251927048582" class="text-slate-200 hover:text-white font-mono-tech">+251-927-048-582</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-tealLight shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <a href="mailto:fishhydroge@gmail.com" class="text-slate-200 hover:text-white font-mono-tech">fishhydroge@gmail.com</a>
+              </div>
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-tealLight mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+                <span class="text-slate-200">National Standards Co-Author (BRITE Project Vols. I &amp; II)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Impact Metrics Banner -->
+      <div class="mt-12 pt-10 border-t border-white/15 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono-tech text-tealLight">23+</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Years Water Sector Experience</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono-tech text-white">122</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Documented Assignments</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono-tech text-tealLight">78+</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Rural Piped Water (RPS) Schemes</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono-tech text-white">100+</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Global RFPs Evaluated (QCBS)</div>
+        </div>
+        <div class="col-span-2 sm:col-span-1 rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-5">
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono-tech text-tealLight">100+</div>
+          <div class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Boreholes Supervised (to 300m)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Progression Timeline -->
+  <section id="timeline" class="py-16 sm:py-20 bg-sand/50 border-b border-sandDark/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-mono-tech uppercase tracking-widest text-tealHydro font-semibold">Institutional Leadership</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-1">Career Progression Timeline (2005 – Present)</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">
+          Over two decades of progressive technical, supervisory, and fiduciary leadership across federal ministries, regional design enterprises, water works construction, and woreda-level implementation.
+        </p>
+      </div>
+
+      <div class="relative border-l-2 border-tealHydro/40 ml-3 sm:ml-6 space-y-8">
+        <!-- Role 1 -->
+        <div class="relative pl-7 sm:pl-10">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-tealHydro ring-4 ring-white shadow"></span>
+          <div class="rounded-2xl bg-white p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-tealHydro/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-navy">Senior Hydrogeologist &amp; Project Implementing Team (PIT) Member</h3>
+                <p class="text-sm font-semibold text-tealHydro">Ministry of Water and Energy (MoWE) — Horn of Africa Groundwater for Resilience Project (HoA-GW4RP / P174867)</p>
+              </div>
+              <span class="px-3 py-1 rounded-xl bg-navy text-white text-xs font-mono-tech font-medium">
+                Feb 2023 – Present • Addis Ababa
+              </span>
+            </div>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm text-slate-600 mt-4">
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Technical appraisal, yield verification, water quality validation (WHO/CES-58), and QA/QC audits across 78+ Rural Piped Water Supply (RPS) schemes and Dire Dawa MAR.</span></li>
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Lead Technical Evaluator for 16 QCBS procurement packages (100+ global/national RFPs across 15 geographic areas) clearing World Bank No-Objection reviews.</span></li>
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Principal Appraiser for the National Groundwater Monitoring System Assessment &amp; 10–20 Year Strategic Master Plan; co-author of BRITE National Groundwater Guidelines.</span></li>
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Draft BOQs and drilling specifications for multi-lot deep drilling tenders (26+8+5+12 wells), chair validation workshops, and enforce World Bank ESF/POM compliance.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="relative pl-7 sm:pl-10">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy ring-4 ring-white shadow"></span>
+          <div class="rounded-2xl bg-white p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-tealHydro/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-navy">Senior Hydrogeologist &amp; Acting Deputy Manager</h3>
+                <p class="text-sm font-semibold text-tealHydro">South Design and Construction Supervision Enterprise (SDCSE) — Water Supply Study, Design &amp; Supervision Core Process</p>
+              </div>
+              <span class="px-3 py-1 rounded-xl bg-sand text-navy text-xs font-mono-tech font-semibold">
+                Oct 2015 – Jan 2023 • Hawassa
+              </span>
+            </div>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm text-slate-600 mt-4">
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Directed hydrogeological &amp; geophysical investigations (VES), well siting, feasibility studies, and detailed engineering designs for 11-Town, 10-Town, 18-Town, and 20-Town WS&amp;S clusters.</span></li>
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Constructed and calibrated MODFLOW groundwater flow models, 3D subsurface models (RockWorks), and recharge/baseflow balances (BFI+3).</span></li>
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Executed multi-stage pumping test analyses (Cooper-Jacob, Theis, Neuman, Eden-Hazel, Rorabaugh) and hydrochemical facies modeling (Aquachem).</span></li>
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Administered drilling contracts and supervised construction for universities (Mizan-Tepi, Worabe, Wolaita-Sodo, Wachamo, Bonga) and 8-woreda irrigation schemes.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Role 3 -->
+        <div class="relative pl-7 sm:pl-10">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy ring-4 ring-white shadow"></span>
+          <div class="rounded-2xl bg-white p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-tealHydro/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-navy">Project Coordinator, Senior Hydrogeologist &amp; Drilling Core Process Head</h3>
+                <p class="text-sm font-semibold text-tealHydro">South Water Works Construction Enterprise (SWWCE)</p>
+              </div>
+              <span class="px-3 py-1 rounded-xl bg-sand text-navy text-xs font-mono-tech font-semibold">
+                Jan 2008 – Oct 2015 • Hawassa
+              </span>
+            </div>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm text-slate-600 mt-4">
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Served as Hydrogeologist Grade 2/3, Project Manager, Water Well Drilling &amp; Pump Test Case Team Coordinator, and Drilling Core Process Deputy Manager.</span></li>
+              <li class="flex items-start gap-2"><span class="text-tealHydro font-bold">•</span><span>Coordinated end-to-end WS&amp;S project planning, solar/diesel/wind pumping system design, donor/government financial reporting, and WaSHCo operator training.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Role 4 -->
+        <div class="relative pl-7 sm:pl-10">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-white shadow"></span>
+          <div class="rounded-2xl bg-white p-6 sm:p-7 shadow-sm border border-slate-200/80 hover:border-tealHydro/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-navy">Geologist / Water Supply Officer</h3>
+                <p class="text-sm font-semibold text-tealHydro">Gimbichu Woreda Water Supply &amp; Sanitation Office — East Showa Zone, Oromia Region</p>
+              </div>
+              <span class="px-3 py-1 rounded-xl bg-sand text-navy text-xs font-mono-tech font-semibold">
+                Nov 2005 – Jan 2008 • Oromia
+              </span>
+            </div>
+            <p class="text-sm text-slate-600 mt-2">
+              Conducted rural groundwater source investigations, geological mapping, borehole siting, and Rural WASH (R-WASH) construction supervision and contractual quality verification.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Searchable & Filterable 122-Project Directory -->
+  <section id="projects" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-mono-tech uppercase tracking-widest text-tealHydro font-semibold">Complete Track Record</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-navy mt-1">122-Assignment Project Directory</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+            Search and filter every documented assignment across Ethiopia—including World Bank HoA-GW4RP appraisals, Dire Dawa MAR, national standards, QCBS evaluations, municipal water systems, and drilling supervision.
+          </p>
+        </div>
+
+        <!-- View Switcher & Counter -->
+        <div class="flex items-center gap-3 self-start lg:self-end">
+          <div class="px-3.5 py-2 rounded-xl bg-sand text-navy text-xs sm:text-sm font-mono-tech font-semibold">
+            Showing <span id="visibleCount" class="text-tealHydro font-bold">122</span> of 122
+          </div>
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200">
+            <button id="gridViewBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy text-white shadow-sm transition-all flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
+              <span>Cards</span>
+            </button>
+            <button id="tableViewBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy transition-all flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16" /></svg>
+              <span>Compact Table</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search & Filter Controls -->
+      <div class="rounded-2xl bg-sand/60 border border-sandDark p-4 sm:p-6 mb-8 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+          <!-- Search Input -->
+          <div class="md:col-span-8 relative">
+            <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input
+              id="projectSearch"
+              type="text"
+              placeholder="Search by project # (e.g., #1), scheme name (Dire Dawa, Kumato, Metema), woreda, region, or keyword (MODFLOW, VES, QCBS)..."
+              class="w-full pl-11 pr-10 py-3 rounded-xl bg-white border border-slate-300 text-sm text-charcoal placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-tealHydro focus:border-tealHydro"
+            />
+            <button id="clearSearchBtn" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-400 hover:text-navy px-2 py-1">
+              Clear
+            </button>
+          </div>
+
+          <!-- Region Dropdown -->
+          <div class="md:col-span-4">
+            <select id="regionFilter" aria-label="Filter by Region" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-charcoal font-medium focus:outline-none focus:ring-2 focus:ring-tealHydro focus:border-tealHydro">
+              <option value="ALL">All Regions &amp; National Scope</option>
+              <option value="National">National / Multi-Regional</option>
+              <option value="Oromia">Oromia Region</option>
+              <option value="Amhara">Amhara Region</option>
+              <option value="Somali">Somali Region</option>
+              <option value="South Ethiopia">South Ethiopia / SNNPR</option>
+              <option value="Southwest Ethiopia">Southwest Ethiopia (SWEPRS)</option>
+              <option value="Central Ethiopia">Central Ethiopia Region</option>
+              <option value="Afar">Afar Region</option>
+              <option value="Benishangul-Gumuz">Benishangul-Gumuz Region</option>
+              <option value="Gambela">Gambela Region</option>
+              <option value="Dire Dawa">Dire Dawa Administration</option>
+              <option value="Harari">Harari Region</option>
+              <option value="Sidama">Sidama Region</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="categoryPills" class="flex flex-wrap gap-2 pt-1">
+          <button type="button" data-cat="ALL" class="cat-pill active px-3.5 py-2 rounded-xl text-xs font-semibold bg-navy text-white shadow-sm transition-all">
+            All Assignments (122)
+          </button>
+          <button type="button" data-cat="Flagship & National Standards" class="cat-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-charcoal border border-slate-200 hover:border-tealHydro transition-all">
+            Flagship &amp; National Standards (5)
+          </button>
+          <button type="button" data-cat="Rural Piped Systems (RPS)" class="cat-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-charcoal border border-slate-200 hover:border-tealHydro transition-all">
+            Rural Piped Systems [RPS] (88)
+          </button>
+          <button type="button" data-cat="QCBS Procurement Appraisals" class="cat-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-charcoal border border-slate-200 hover:border-tealHydro transition-all">
+            QCBS Procurement Appraisals (15)
+          </button>
+          <button type="button" data-cat="Urban & Institutional WS&S" class="cat-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-charcoal border border-slate-200 hover:border-tealHydro transition-all">
+            Urban &amp; Institutional WS&amp;S (9)
+          </button>
+          <button type="button" data-cat="Irrigation & CR-WaSH" class="cat-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-charcoal border border-slate-200 hover:border-tealHydro transition-all">
+            Irrigation &amp; CR-WaSH (5)
+          </button>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden rounded-2xl border-2 border-dashed border-slate-200 p-12 text-center space-y-3">
+        <p class="text-lg font-bold text-navy">No assignments match your current filter criteria</p>
+        <p class="text-sm text-slate-500">Try clearing your search keyword or switching to "All Assignments (122)".</p>
+        <button id="resetFiltersBtn" type="button" class="px-5 py-2.5 rounded-xl bg-tealHydro text-white text-xs font-semibold hover:bg-navy transition-colors">
+          Reset All Filters
+        </button>
+      </div>
+
+      <!-- Card Grid View Container -->
+      <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Compact Table View Container -->
+      <div id="tableContainer" class="hidden overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-navy text-white text-xs uppercase tracking-wider">
+              <th class="py-3.5 px-4 font-mono-tech w-16">#</th>
+              <th class="py-3.5 px-4">Assignment / Project Title</th>
+              <th class="py-3.5 px-4 hidden md:table-cell">Category</th>
+              <th class="py-3.5 px-4 hidden sm:table-cell">Region / Location</th>
+              <th class="py-3.5 px-4 hidden lg:table-cell">Period</th>
+              <th class="py-3.5 px-4 text-right">Details</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody" class="divide-y divide-slate-200 text-sm"></tbody>
+        </table>
+      </div>
+
+      <!-- Load More / Show All Controls -->
+      <div id="paginationControls" class="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <button id="loadMoreBtn" type="button" class="px-6 py-3 rounded-xl bg-navy hover:bg-tealHydro text-white text-sm font-semibold shadow-sm transition-colors">
+          Load More Projects
+        </button>
+        <button id="showAllBtn" type="button" class="px-6 py-3 rounded-xl bg-sand hover:bg-sandDark text-navy text-sm font-semibold transition-colors">
+          Show All Matching (<span id="remainingCount">0</span> remaining)
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Stack, Education & Licensure -->
+  <section id="credentials" class="py-16 sm:py-20 bg-navy text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-mono-tech uppercase tracking-widest text-tealLight font-semibold">Credentials &amp; Quantitative Toolkit</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Academic Background, Licensure &amp; Technical Stack</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Education & Licensure Column -->
+        <div class="lg:col-span-5 space-y-5">
+          <!-- Licensure Card -->
+          <div class="rounded-2xl bg-white/10 border border-tealLight/40 p-6">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-mono-tech uppercase tracking-wider text-tealLight font-semibold">Statutory Licensure</span>
+              <span class="px-2.5 py-0.5 rounded-md bg-tealHydro text-white font-mono-tech text-xs font-bold">Grade III</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Professional Hydrogeologist — Water Work Design</h3>
+            <p class="text-sm text-slate-300 mt-1">Ministry of Water and Energy / Ethiopian Construction Authority</p>
+            <p class="text-xs font-mono-tech text-sand mt-3 pt-3 border-t border-white/10">Registration No.: PHCO/1236</p>
+          </div>
+
+          <!-- MSc Card -->
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-mono-tech text-tealLight font-semibold">Postgraduate Degree</span>
+              <span class="text-xs font-mono-tech text-slate-300">2009 – 2018</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Master of Science (MSc) in Hydrogeology</h3>
+            <p class="text-sm text-slate-300">Mekelle University, Ethiopia</p>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed bg-navyLight/80 p-3 rounded-xl border border-white/10">
+              <strong class="text-white">Thesis:</strong> “Groundwater Potential and Well Yield Discrepancies: Hydrogeological Controls, Drilling Challenges, and Aquifer Parameter–Resistivity Relationships in Upper Bilate River Basin, Main Ethiopian Rift Valley, Southern Ethiopia.”
+            </p>
+          </div>
+
+          <!-- BSc Card -->
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-mono-tech text-tealLight font-semibold">Undergraduate Degree</span>
+              <span class="text-xs font-mono-tech text-slate-300">2001 – 2005</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Bachelor of Science (BSc) in Earth Sciences</h3>
+            <p class="text-sm text-slate-300">Addis Ababa University, Ethiopia (Geology &amp; Geophysics)</p>
+          </div>
+
+          <!-- Languages -->
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-tealLight mb-3">Working Languages</h3>
+            <div class="grid grid-cols-3 gap-3 text-center">
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <div class="font-bold text-white text-sm">Amharic</div>
+                <div class="text-xs text-tealLight mt-0.5">Native</div>
+              </div>
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <div class="font-bold text-white text-sm">English</div>
+                <div class="text-xs text-tealLight mt-0.5">Excellent</div>
+              </div>
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <div class="font-bold text-white text-sm">Afaan Oromo</div>
+                <div class="text-xs text-tealLight mt-0.5">Good</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Software Grid Column -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6 sm:p-8 h-full flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2">Hydrogeological Modeling, Geophysics &amp; Engineering Software</h3>
+              <p class="text-sm text-slate-300 mb-6">
+                Applied across 122 field investigations, numerical aquifer models, downhole geophysical log audits, and infrastructure BOQ verifications.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Category 1 -->
+                <div class="rounded-xl bg-navyLight/90 border border-white/10 p-4">
+                  <div class="text-xs font-mono-tech text-tealLight uppercase font-semibold mb-2">Groundwater Flow &amp; Recharge Modeling</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">MODFLOW (3D Flow)</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">HYDRUS-1D (MAR)</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">BFI+3 Baseflow</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Hydro Office</span>
+                  </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="rounded-xl bg-navyLight/90 border border-white/10 p-4">
+                  <div class="text-xs font-mono-tech text-tealLight uppercase font-semibold mb-2">Aquifer Hydraulics &amp; Pumping Tests</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Aquifer Test</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Cooper-Jacob &amp; Theis</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Neuman &amp; Eden-Hazel</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Rorabaugh Step-Test</span>
+                  </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="rounded-xl bg-navyLight/90 border border-white/10 p-4">
+                  <div class="text-xs font-mono-tech text-tealLight uppercase font-semibold mb-2">Geophysics &amp; Subsurface Logging</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">IPI2Win (VES Inversion)</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">RockWorks (3D Subsurface)</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Strater-5 (Well Logs)</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Gamma / SP / Resistivity</span>
+                  </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="rounded-xl bg-navyLight/90 border border-white/10 p-4">
+                  <div class="text-xs font-mono-tech text-tealLight uppercase font-semibold mb-2">Hydrochemistry &amp; Water Quality</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Aquachem</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Piper &amp; SAR Modeling</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">WHO / CES-58 / USEPA</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">RO &amp; Defluoridation Design</span>
+                  </div>
+                </div>
+
+                <!-- Category 5 -->
+                <div class="rounded-xl bg-navyLight/90 border border-white/10 p-4">
+                  <div class="text-xs font-mono-tech text-tealLight uppercase font-semibold mb-2">GIS, Terrain &amp; Contour Mapping</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">ArcGIS 10.5</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Global Mapper</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Surfer 16</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">DEM Lineament Analysis</span>
+                  </div>
+                </div>
+
+                <!-- Category 6 -->
+                <div class="rounded-xl bg-navyLight/90 border border-white/10 p-4">
+                  <div class="text-xs font-mono-tech text-tealLight uppercase font-semibold mb-2">Project Controls &amp; Data Analytics</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">MS Project</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Python (Data Analysis)</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">QCBS / FIDIC / POM</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-medium">Downhole Camera Audits</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TOR Compliance Banner -->
+            <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+              <div class="text-xs sm:text-sm text-slate-300">
+                <span class="font-semibold text-white">World Bank HoA-GW4RP TOR Matrix:</span> 100% documented compliance across all 16 Scope Clauses (C1–C16) and 10 Deliverable Categories (E1–E10).
+              </div>
+              <span class="px-3 py-1.5 rounded-xl bg-tealHydro/30 border border-tealLight/40 text-xs font-mono-tech font-semibold text-tealLight">
+                60%+ Field Presence Verified
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Institutional Endorsements & Specialized Training -->
+  <section id="endorsements" class="py-16 sm:py-20 bg-sand/50 border-b border-sandDark/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-mono-tech uppercase tracking-widest text-tealHydro font-semibold">Verified Track Record</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-1">Institutional Endorsements &amp; Specialized Certifications</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">
+          Backed by formal letters of recommendation from federal state ministers, enterprise general managers, and international training institutes.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Official Letters of Recommendation -->
+        <div class="lg:col-span-6 space-y-4">
+          <h3 class="text-lg font-bold text-navy flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-tealHydro"></span>
+            <span>Official Letters of Recommendation &amp; Testimonials</span>
+          </h3>
+
+          <div class="rounded-2xl bg-white p-5 border border-slate-200 shadow-sm space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h4 class="font-bold text-navy text-base">Ministry of Water and Energy (MoWE) — Federal Level</h4>
+                <p class="text-xs font-medium text-tealHydro">Endorsed by State Minister Ambassador Asfaw Dingamo (PhD) &amp; HR Directorate</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">6 Letters</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Formal institutional endorsements covering Dire Dawa MAR (DDMAR), 15-Area GWPA Program (72 RFPs &amp; 126 test wells), BaSRINET (AICS/Team Europe), National Groundwater Monitoring System Assessment, 18-RPS Revisions, 58-RPS Cluster, and 16/30-RPS Yield &amp; Quality Audits.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-5 border border-slate-200 shadow-sm space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h4 class="font-bold text-navy text-base">South Design &amp; Construction Supervision Enterprise (SDCSE)</h4>
+                <p class="text-xs font-medium text-tealHydro">Signed by Wubayehu Tizazu Gebre (General Manager) &amp; Ayichew Tadesse (Deputy GM)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">8+ Years</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Certifies leadership as Senior Hydrogeologist and Acting Deputy Manager across Rift Valley Lake, Omo-Gibe, and Baro-Akobo basins—covering 59 towns, multi-kebele CR-WaSH schemes, university wellfields, and regional geologist training.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-5 border border-slate-200 shadow-sm space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h4 class="font-bold text-navy text-base">SWWCE, Wolaita Zone Water Dept. &amp; Gimbichu Woreda</h4>
+                <p class="text-xs font-medium text-tealHydro">Construction Supervision, Core Process Leadership &amp; R-WASH Testimonials</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">2005–2015</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Verifies tenure as Drilling &amp; Pump Test Case Team Coordinator, Drilling Core Process Deputy Manager, and practical trainer for regional hydrogeologists.
+            </p>
+          </div>
+
+          <!-- Key Institutional Referees -->
+          <div class="rounded-2xl bg-navy text-white p-5 space-y-3">
+            <h4 class="text-xs font-mono-tech uppercase tracking-wider text-tealLight font-semibold">Institutional Leadership References</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <div class="font-bold text-white">Ato Kassahun Beyene</div>
+                <div class="text-slate-300">Project Coordinator, HoA-GW4RP WS PIT (MoWE)</div>
+                <div class="font-mono-tech text-tealLight mt-1">+251-911-125-319</div>
+              </div>
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <div class="font-bold text-white">Dr. Zebene Lakewu</div>
+                <div class="text-slate-300">Head Project Coordinator, HoA-GW4RP PMCU (MoWE)</div>
+                <div class="font-mono-tech text-tealLight mt-1">+251-934-000-511</div>
+              </div>
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <div class="font-bold text-white">Dr. Kebede Gerba</div>
+                <div class="text-slate-300">Deputy Project Coordinator, HoA-GW4RP GWPA</div>
+                <div class="font-mono-tech text-tealLight mt-1">+251-991-161-430</div>
+              </div>
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <div class="font-bold text-white">Ato Abdiue Mekonin</div>
+                <div class="text-slate-300">Senior Lead, SDCSE (Hawassa)</div>
+                <div class="font-mono-tech text-tealLight mt-1">+251-913-333-524</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Specialized Certifications & Trainings -->
+        <div class="lg:col-span-6 space-y-4">
+          <h3 class="text-lg font-bold text-navy flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-tealHydro"></span>
+            <span>Specialized International &amp; National Certifications (2008 – 2026)</span>
+          </h3>
+
+          <div class="rounded-2xl bg-white border border-slate-200 shadow-sm divide-y divide-slate-100">
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">Advanced Training on Managed Aquifer Recharge (MAR)</h4>
+                <p class="text-xs text-slate-500 mt-0.5">SG Geotechnica a.s. (Czechia) / Aquacon / UHL &amp; Associates (USA) / LRE Water / MoWE</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-tealHydro/10 text-tealHydro font-mono-tech text-xs font-semibold shrink-0">Mar 2026</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">National Groundwater Monitoring System Assessment &amp; Well Design</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Ministry of Water and Energy (MoWE) / DH Consult / World Bank HoA-GW4RP</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-tealHydro/10 text-tealHydro font-mono-tech text-xs font-semibold shrink-0">Jan 2026</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">Data Analysis Fundamentals — Verified Nanodegree</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Udacity (Part of Accenture) / Ethiopian Coders Initiative</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-tealHydro/10 text-tealHydro font-mono-tech text-xs font-semibold shrink-0">Jul 2025</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">Building Resilient Boreholes in the IGAD Region under Arid Climate</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Intergovernmental Authority on Development (IGAD) / World Bank HoA-GW4RP</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">Mar 2024</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">World Bank Social &amp; Environmental Safeguard Instruments (ESF)</h4>
+                <p class="text-xs text-slate-500 mt-0.5">The World Bank / MoWE / Ministry of Irrigation &amp; Lowlands</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">Feb 2024</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">GIS and Groundwater Modeling for Water Resource Management</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Ethiopian Water Technology Institute (EWTI)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">Apr 2023</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">Construction Project Management, Cost Estimation &amp; Contract Administration</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Ethiopian Construction Project Management Institute (ECPMI)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">Apr 2021</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">Project Planning &amp; Scheduling (MS-Project) and ArcGIS 10.3</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Ethiopian Water Technology Institute (EWTI) &amp; ECDSWC</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">2017–2019</span>
+            </div>
+
+            <div class="p-4 flex items-start justify-between gap-3">
+              <div>
+                <h4 class="font-bold text-navy text-sm">Drilling Fundamentals Application Course &amp; JICA Groundwater Investigation</h4>
+                <p class="text-xs text-slate-500 mt-0.5">GEFCO Inc. (Jan 2013), JICA / EWTC Groundwater Investigation (Jul 2012), &amp; JICA ToT (Dec 2008)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sand text-navy font-mono-tech text-xs font-semibold shrink-0">2008–2013</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultation & Assignment Inquiry Section -->
+  <section id="contact" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-navy text-white overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12">
+        <!-- Direct Contact Panel -->
+        <div class="lg:col-span-5 p-8 sm:p-10 bg-navyLight flex flex-col justify-between space-y-8">
+          <div class="space-y-4">
+            <span class="text-xs font-mono-tech uppercase tracking-widest text-tealLight font-semibold">Direct Engagement</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Consultation &amp; Assignment Inquiry</h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Available for senior hydrogeological advisory, World Bank / multilateral project implementation (PIT/PMCU), Managed Aquifer Recharge (MAR) engineering, deep drilling supervision, and QCBS technical evaluation mandates.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+              <div class="text-xs text-tealLight font-mono-tech uppercase">Base Location</div>
+              <div class="font-semibold text-white mt-0.5">Addis Ababa, Ethiopia</div>
+              <div class="text-xs text-slate-300 mt-0.5">Available for domestic &amp; regional Horn of Africa deployment</div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs text-tealLight font-mono-tech uppercase">Direct Telephone</div>
+                <a href="tel:+251927048582" class="font-mono-tech font-bold text-white text-base hover:text-tealLight transition-colors">
+                  +251-927-048-582
+                </a>
+              </div>
+              <button type="button" onclick="copyText('+251-927-048-582', this)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-tealHydro text-xs font-semibold transition-colors">
+                Copy
+              </button>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs text-tealLight font-mono-tech uppercase">Official Email</div>
+                <a href="mailto:fishhydroge@gmail.com" class="font-mono-tech font-bold text-white text-base hover:text-tealLight transition-colors">
+                  fishhydroge@gmail.com
+                </a>
+              </div>
+              <button type="button" onclick="copyText('fishhydroge@gmail.com', this)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-tealHydro text-xs font-semibold transition-colors">
+                Copy
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Inquiry Form -->
+        <div class="lg:col-span-7 p-8 sm:p-10">
+          <form id="inquiryForm" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="senderName" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Your Name / Title *</label>
+                <input id="senderName" type="text" required placeholder="e.g., Dr. Sarah Mekonnen, Task Team Leader" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-tealLight" />
+              </div>
+              <div>
+                <label for="senderOrg" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Organization / Agency *</label>
+                <input id="senderOrg" type="text" required placeholder="e.g., World Bank / MoWE / Engineering JV" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-tealLight" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="senderEmail" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Return Email *</label>
+                <input id="senderEmail" type="email" required placeholder="name@organization.org" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-tealLight" />
+              </div>
+              <div>
+                <label for="inquiryType" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Engagement Scope</label>
+                <select id="inquiryType" class="w-full px-4 py-3 rounded-xl bg-navyLight border border-white/20 text-white text-sm focus:outline-none focus:ring-2 focus:ring-tealLight">
+                  <option value="Individual Consultant (WB / Multilateral)">Individual Consultant (WB / Multilateral)</option>
+                  <option value="Groundwater Exploration & MAR Study">Groundwater Exploration &amp; MAR Study</option>
+                  <option value="Deep Well Drilling Supervision & QA/QC">Deep Well Drilling Supervision &amp; QA/QC</option>
+                  <option value="QCBS Technical Evaluation / Advisory">QCBS Technical Evaluation / Advisory</option>
+                  <option value="Request Full CV & Annex Certificates">Request Full CV &amp; Annex Certificates</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="inquiryMessage" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Assignment Details / Reference No. *</label>
+              <textarea id="inquiryMessage" rows="4" required placeholder="Include project location, TOR reference number, expected timeline, or specific deliverables..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-tealLight"></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+              <button type="submit" class="px-6 py-3.5 rounded-xl bg-tealHydro hover:bg-tealLight text-white font-semibold text-sm shadow-lg transition-all flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                <span>Compose Email to fishhydroge@gmail.com</span>
+              </button>
+              <span id="formStatus" class="text-xs font-medium text-tealLight"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div>
+        <span class="font-bold text-white">Fisseha Teka Hailu</span> • MSc in Hydrogeology • Professional Hydrogeologist Grade III (<span class="font-mono-tech">PHCO/1236</span>)
+      </div>
+      <div class="font-mono-tech">
+        Addis Ababa, Ethiopia • +251-927-048-582 • fishhydroge@gmail.com
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="projectModal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden animate-fadeIn">
+      <!-- Modal Header -->
+      <div class="bg-navy text-white px-6 py-5 flex items-start justify-between gap-4">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span id="modalId" class="px-2.5 py-0.5 rounded-lg bg-tealHydro text-white font-mono-tech text-xs font-bold">#1</span>
+            <span id="modalCategory" class="px-2.5 py-0.5 rounded-lg bg-white/10 text-tealLight text-xs font-medium">Category</span>
+            <span id="modalPeriod" class="text-xs font-mono-tech text-slate-300">2024–2026</span>
+          </div>
+          <h3 id="modalTitle" class="text-lg sm:text-xl font-bold text-white leading-snug">Project Title</h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Close Modal" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-5 text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-sand/60 border border-sandDark">
+            <div class="text-[11px] font-mono-tech uppercase text-slate-500 font-semibold">Client &amp; Financier</div>
+            <div id="modalClient" class="font-semibold text-navy mt-0.5">Client Info</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-sand/60 border border-sandDark">
+            <div class="text-[11px] font-mono-tech uppercase text-slate-500 font-semibold">Location / Basin</div>
+            <div id="modalLocation" class="font-semibold text-navy mt-0.5">Location Info</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-sand/60 border border-sandDark">
+            <div class="text-[11px] font-mono-tech uppercase text-slate-500 font-semibold">Role Held</div>
+            <div id="modalRole" class="font-semibold text-tealHydro mt-0.5">Role Info</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-sand/60 border border-sandDark">
+            <div class="text-[11px] font-mono-tech uppercase text-slate-500 font-semibold">Contract Scale / Value</div>
+            <div id="modalValue" class="font-mono-tech font-semibold text-navy mt-0.5">Scale / Value</div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono-tech uppercase tracking-wider text-tealHydro font-bold mb-2">Key Technical Scope &amp; Deliverables</h4>
+          <ul id="modalDeliverables" class="space-y-2 text-slate-700 leading-relaxed"></ul>
+        </div>
+
+        <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+          <span id="modalTor" class="text-xs font-mono-tech text-slate-500">TOR Mapping: C1, C3, C6</span>
+          <button id="closeModalFooterBtn" type="button" class="px-5 py-2.5 rounded-xl bg-navy hover:bg-tealHydro text-white text-xs font-semibold transition-colors">
+            Close Record
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl bg-navy text-white text-xs font-semibold shadow-xl border border-tealLight/40">
+    Copied to clipboard
+  </div>
+
+  <script>
+    // Complete 122-Assignment Dataset for Fisseha Teka Hailu
+    const PROJECTS = [
+      // #1 - #5 Flagship & National Standards
+      {
+        id: 1,
+        title: "Feasibility Study and Detail Design of Dire Dawa Managed Aquifer Recharge (MAR)",
+        category: "Flagship & National Standards",
+        region: "Dire Dawa",
+        location: "Dire Dawa Administration (1,558 km² Study Area)",
+        client: "Ministry of Water and Energy (MoWE) / World Bank HoA-GW4RP (Ref: ET-MOWE-326006-CS-QCBS)",
+        period: "2024–2026",
+        role: "Senior Hydrogeologist & Project Implementing Team (PIT) Member",
+        value: "USD 210M Program Component • JV: SG Geotechnica, Aquacon, UHL & LRE Water",
+        tor: "TOR-C1, C2, C3, C5, C6, C8, C9, C10, C12 | TOR-E1–E10",
+        deliverables: [
+          "Reviewed conceptual and numerical groundwater models (MODFLOW) for block-faulted sedimentary aquifers and rift fault recharge pathways.",
+          "Evaluated cascade dam strategies, trapping efficiency, RUSLE/MUSLE sedimentation modeling, and 8 prioritized prototype MAR dam sites.",
+          "Directed geotechnical core drilling (20–40m), Lugeon permeability testing, 2D resistivity imaging, geologic logging, and monitoring borehole completion design.",
+          "Executed Cooper-Jacob, Theis, and Neuman pumping test interpretations, QCBS procurement evaluations, and MAR O&M capacity building."
+        ]
+      },
+      {
+        id: 2,
+        title: "Metema and Humera 14 Test Wells Drilling in Two Lots",
+        category: "Flagship & National Standards",
+        region: "Amhara",
+        location: "Metema & Humera Areas, Amhara / Tigray Sedimentary Basin",
+        client: "Ministry of Water and Energy (MoWE) / World Bank HoA-GW4RP",
+        period: "2025",
+        role: "Bid Evaluation & Contract Negotiation Committee Member / Lead Supervisor",
+        value: "14 Deep Exploratory Test Wells (up to 300m depth) across 2 Lots",
+        tor: "TOR-C1, C4, C6, C8, C9, C10, C12, C13 | TOR-E2, E8, E9, E10",
+        deliverables: [
+          "Developed detailed deep drilling specifications (up to 300m depth) and led technical/financial bid evaluations and contract negotiations with Water Works Corporation.",
+          "Supervised drilling contractors in complex sedimentary basin formations, verifying lithological logs, water quality, and test pumping yields.",
+          "Administered contracts, built a contractor performance & drilling cost database, and facilitated regional lessons-learned workshops."
+        ]
+      },
+      {
+        id: 3,
+        title: "National Groundwater Monitoring System Assessment, Site Selection, and Design of New Monitoring Wells",
+        category: "Flagship & National Standards",
+        region: "National",
+        location: "Ethiopia (National Coverage — All Major River Basins)",
+        client: "Ministry of Water and Energy (MoWE) / World Bank HoA-GW4RP",
+        period: "12 Months (Phased)",
+        role: "Principal Technical Appraiser & Quality Assurance Reviewer",
+        value: "10–20 Year National Strategic Master Plan & Telemetry Network",
+        tor: "TOR-C1, C2, C3, C10, C11, C12 | TOR-E5, E6, E8, E9, E10",
+        deliverables: [
+          "Appraised diagnostic audits of Ethiopia's existing groundwater monitoring network infrastructure, telemetry, and data reliability.",
+          "Audited geoelectrical, structural, and hydrogeological siting criteria for new deep monitoring wells under the 10–20 Year Strategic Master Plan.",
+          "Approved drilling specifications, screen/casing schedules, anti-contamination grouting protocols, and national telemetry database architecture."
+        ]
+      },
+      {
+        id: 4,
+        title: "Basin-Scale Resilience Initiative for Ethiopia (BaSRINET) Project",
+        category: "Flagship & National Standards",
+        region: "National",
+        location: "Lower & Middle Awash and Lower Wabi-Shebelle Sub-Basins",
+        client: "Ministry of Water and Energy (MoWE) / Italian Agency for Development Cooperation (AICS) & Team Europe Initiative (EU, NL, DK, FI)",
+        period: "2024–2025",
+        role: "Technical Evaluation Committee Member (Lot-1 & Lot-2)",
+        value: "43 Consultancy EOI Dossiers & 9 Multi-Disciplinary RFPs Evaluated",
+        tor: "TOR-C2, C8, C9, C11, C15 | TOR-E6, E8, E9",
+        deliverables: [
+          "Formally designated to steer Lot-1 (Groundwater Exploration & 6 Test Wells Siting/Supervision) and Lot-2 (5 New Monitoring Wells Siting & Design).",
+          "Systematically scored technical qualification dossiers from 43 international/domestic firms and evaluated 9 competitive RFPs under POM and Team Europe VfM criteria."
+        ]
+      },
+      {
+        id: 5,
+        title: "Development of National Groundwater Standards and Engineering Guidelines (BRITE Project)",
+        category: "Flagship & National Standards",
+        region: "National",
+        location: "Federal Democratic Republic of Ethiopia (Nationwide Baseline)",
+        client: "Ministry of Water and Energy (MoWE) / Federal Water Sector Development Fund",
+        period: "Comprehensive Review Term",
+        role: "Senior Hydrogeological Expert & Lead Contributor",
+        value: "National Regulatory Baseline (Volumes I & II)",
+        tor: "TOR-C2, C4, C5, C7, C13 | TOR-E6, E10",
+        deliverables: [
+          "Co-developed the Ethiopian Groundwater Study (Volume I) and Ethiopian Groundwater Well Drilling & Construction Guidelines (Volume II).",
+          "Established nationwide technical criteria, borehole QA/QC protocols, and regulatory enforcement frameworks aligning federal and regional water agencies."
+        ]
+      },
+
+      // #6 - #25: 20 RPS Revisions (2023-2024)
+      ...[
+        { id: 6, name: "Kumato RPS", region: "Sidama", loc: "Sidama / Oromia Region" },
+        { id: 7, name: "Adame-Teso RPS", region: "Sidama", loc: "Sidama / Oromia Region" },
+        { id: 8, name: "Shondolo-Liwo RPS", region: "Sidama", loc: "Sidama / Oromia Region" },
+        { id: 9, name: "Korangoge RPS", region: "Sidama", loc: "Sidama / Oromia Region" },
+        { id: 10, name: "Derwanaje RPS", region: "Somali", loc: "Somali Region" },
+        { id: 11, name: "Maygagle RPS", region: "Somali", loc: "Somali Region" },
+        { id: 12, name: "Afar-Ridod RPS", region: "Somali", loc: "Somali Region" },
+        { id: 13, name: "Mire-Faratag RPS", region: "Somali", loc: "Somali Region" },
+        { id: 14, name: "Dida Yabelo RPS", region: "Oromia", loc: "Oromia Region" },
+        { id: 15, name: "Kawa RPS", region: "Harari", loc: "Harari Region" },
+        { id: 16, name: "Golele RPS", region: "Harari", loc: "Harari Region" },
+        { id: 17, name: "Romso RPS", region: "South Ethiopia", loc: "South Ethiopia Region" },
+        { id: 18, name: "Meti RPS", region: "Southwest Ethiopia", loc: "Southwest Ethiopia Peoples Region" },
+        { id: 19, name: "Goray RPS", region: "Oromia", loc: "Oromia Region" },
+        { id: 20, name: "Erdar RPS", region: "Somali", loc: "Somali Region" },
+        { id: 21, name: "Hobicha RPS", region: "South Ethiopia", loc: "South Ethiopia Region" },
+        { id: 22, name: "Haduba RPS", region: "South Ethiopia", loc: "South Ethiopia Region" },
+        { id: 23, name: "Sukul RPS", region: "Oromia", loc: "Oromia Region" },
+        { id: 24, name: "Gabla RPS", region: "Oromia", loc: "Oromia Region" },
+        { id: 25, name: "1st Teffio RPS", region: "Central Ethiopia", loc: "Central Ethiopia / Amhara Region" }
+      ].map(item => ({
+        id: item.id,
+        title: `Revision & Recommendation on Feasibility Study and Detailed Engineering Design for ${item.name}`,
+        category: "Rural Piped Systems (RPS)",
+        region: item.region,
+        location: `${item.loc}, Ethiopia`,
+        client: "Ministry of Water and Energy (MoWE) — HoA-GW4RP (World Bank Financed)",
+        period: "2023–2024",
+        role: "Senior Hydrogeologist & Project Implementing Team (PIT) Member",
+        value: "USD ~1.07M Est. Contract Value per RPS Scheme",
+        tor: "TOR-C1, C2, C3, C6 | TOR-E2, E3, E4, E8, E10",
+        deliverables: [
+          "Conducted detailed quantity and quality assessments on pumping test datasets and laboratory water chemistry to determine safe yields and verify potability against WHO and CES-58 standards.",
+          "Recommended advanced water treatment infrastructure (Reverse Osmosis desalination and Hydroxyapatite defluoridation plants) where baseline parameters exceeded limits.",
+          "Supervised design integration of climate-resilient groundwater wells equipped with automated water-level dataloggers."
+        ]
+      })),
+
+      // #26 - #39: Regional Exploration, Drilling Supervision, Municipal & CR-WaSH (SDCSE)
+      {
+        id: 26,
+        title: "Groundwater Exploration and Water Well Drilling Supervision & Contract Administration of Irrigation Project (8 Woredas)",
+        category: "Irrigation & CR-WaSH",
+        region: "South Ethiopia",
+        location: "Halaba, Wolaita, Hadiya, Gamo, Gurage, Silite & Gofa Zones (14 Boreholes)",
+        client: "SNNPRS Irrigation Schemes Development & Administration Agency",
+        period: "2022",
+        role: "Senior Hydrogeological Specialist / Lead Expert",
+        value: "ETB 3,524,750.00 (14 Irrigation Boreholes)",
+        tor: "TOR-C1, C2, C4, C5, C6, C8, C9, C10, C12, C16 | TOR-E5, E7, E8, E9, E10",
+        deliverables: [
+          "Led groundwater exploration, watershed delineation, water balance assessment, and drilling supervision across 8 woredas (14 boreholes).",
+          "Managed geologic/electrical logging, well completion design, multi-stage pumping test analysis, invoice certification, and regional agency capacity building."
+        ]
+      },
+      {
+        id: 27,
+        title: "Groundwater Exploration and Water Well Drilling Supervision & Contract Administration of Irrigation Project (Tercha Town & Zuria Woreda)",
+        category: "Irrigation & CR-WaSH",
+        region: "Southwest Ethiopia",
+        location: "Tercha Town & Tercha Zuria Woreda, Dawuro Zone, SWEPRS (4 Boreholes)",
+        client: "Southwest Ethiopia Peoples Regional State Irrigation Schemes Development & Administration Agency",
+        period: "2022",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 1,015,737.50 Investigation + ETB 199,345.32/mo Supervision",
+        tor: "TOR-C5, C6, C8, C9, C10, C12 | TOR-E2, E3, E4, E5, E7, E8, E10",
+        deliverables: [
+          "Directed hard-rock structural assessments, catchment hydrology, well completion design, and tender/contract negotiations for 4 irrigation boreholes.",
+          "Tracked water strikes, supervised drilling contractors, and built a structural/yield asset database."
+        ]
+      },
+      {
+        id: 28,
+        title: "Drilling Supervision and Review of Detail Engineering Design for Hammer-Bena CR-WaSH Project",
+        category: "Irrigation & CR-WaSH",
+        region: "South Ethiopia",
+        location: "Hammer & BenaTsemay Woredas, South Omo Zone",
+        client: "SNNPRS Irrigation Schemes Development & Administration Agency",
+        period: "2022",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 7,319,570.34",
+        tor: "TOR-C3, C5, C6, C10, C12, C14 | TOR-E2–E10",
+        deliverables: [
+          "Reviewed detailed engineering designs and supervised drilling of production and monitoring boreholes for climate-resilient community water systems.",
+          "Analyzed hydrochemical data using Aquachem, recommended water treatment protocols, and trained woreda water offices on O&M."
+        ]
+      },
+      {
+        id: 29,
+        title: "Water Well Drilling Supervision & Contract Administration at Mizan-Tepi University",
+        category: "Urban & Institutional WS&S",
+        region: "Southwest Ethiopia",
+        location: "Main Campus, Aman Teaching Hospital Campus, and Tepi Campus (Mizan-Aman & Tepi)",
+        client: "Mizan-Tepi University",
+        period: "2022",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 1,387,728.00 Study + ETB 241,284.38/mo Supervision",
+        tor: "TOR-C1, C6, C9, C10, C12 | TOR-E2–E10",
+        deliverables: [
+          "Supervised institutional water well drilling across three university campuses, verifying down-the-hole stratigraphy, electrical logs, and pump selection depths.",
+          "Administered contracts, endorsed completion certificates, and compiled as-built asset and O&M schedules."
+        ]
+      },
+      {
+        id: 30,
+        title: "Water Source Identification, Feasibility Study, and Detail Design for 11 Towns Water Supply Projects",
+        category: "Urban & Institutional WS&S",
+        region: "South Ethiopia",
+        location: "10 Zones (Areka, Fonko, Arikit, Tocha, Mito-Didjo, Basha, Tunto-Zuria, Decha, Sizi, Jemu, Jeba)",
+        client: "SNNPRS Water Mine and Energy Development Bureau",
+        period: "2021–2022",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 16,307,722.20",
+        tor: "TOR-C1, C2, C3, C5, C6, C8, C10, C11, C12, C13 | TOR-E2, E3, E4, E5, E8, E10",
+        deliverables: [
+          "Executed municipal groundwater investigations, water allocation modeling, Aquifer Test boundary analyses, and well completion designs across 11 towns.",
+          "Prepared structural BOQs, tender packages, and a multi-zone municipal water source database."
+        ]
+      },
+      {
+        id: 31,
+        title: "Feasibility Study and Preliminary & Detail Engineering Design for Sankura Woreda CR-WaSH Multi-Kebeles",
+        category: "Irrigation & CR-WaSH",
+        region: "Central Ethiopia",
+        location: "Sankura Woreda, Silte Zone (2 Towns: AlemGebeya & Regdina + 23 Rural Kebeles)",
+        client: "SNNPRS Water Mine and Energy Development Bureau",
+        period: "2021–2022",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 6,236,323.50",
+        tor: "TOR-C3, C4, C5, C6, C8, C10, C12, C13, C14 | TOR-E2, E3, E4, E5, E7, E8, E10",
+        deliverables: [
+          "Managed VES geophysical profiling, conceptual aquifer modeling, and linking rural-urban WS&S engineering designs for 2 towns and 23 rural kebeles.",
+          "Trained kebele-level WaSH committees on rural water supply governance and preventive maintenance."
+        ]
+      },
+      {
+        id: 32,
+        title: "Water Source Identification, Feasibility Study & Detail Engineering Design for 10 Towns",
+        category: "Urban & Institutional WS&S",
+        region: "South Ethiopia",
+        location: "Wonago, Kulito, Durame, Tebela, LemoGento, Beto, Zada, Kibet, Soyama & Wolkite Towns",
+        client: "SNNPRS Water Mine and Energy Development Bureau",
+        period: "2022",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 13,458,093.75",
+        tor: "TOR-C1, C3, C6, C8, C10, C12 | TOR-E2, E3, E4, E5, E8, E10",
+        deliverables: [
+          "Investigated tectonic and faulting controls on crystalline and volcanic hard-rock aquifers across 10 towns.",
+          "Interpreted pumping tests in fractured rock systems, compiled BOQs/bidding profiles, and developed fracture network maps."
+        ]
+      },
+      {
+        id: 33,
+        title: "Groundwater Source Identification for Selecting Deep Water Well Sites in Menit Golidiya & Menit Shasha Woredas",
+        category: "Urban & Institutional WS&S",
+        region: "Southwest Ethiopia",
+        location: "Zema, Tenkir, Kilu & Baro Kebeles, West Omo Zone",
+        client: "SNNPR Pastoral & Special Support Affairs Coordination Bureau",
+        period: "2021",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 956,417.63",
+        tor: "TOR-C1, C3, C5, C6, C8 | TOR-E2, E10",
+        deliverables: [
+          "Directed structural resource profiling and geophysical investigations to isolate deep water horizons for underserved pastoral communities in hard-rock terrain.",
+          "Prepared technical Terms of Reference, drilling specifications, and BOQs for deep borehole contracts."
+        ]
+      },
+      {
+        id: 34,
+        title: "Study of Groundwater Potential Sites and Determination of Deep Water Well Site Using Geophysical Investigation",
+        category: "Urban & Institutional WS&S",
+        region: "South Ethiopia",
+        location: "Gnagatom (Kakuta & Lokorlem) & Salamago (Dakuba) Woredas, Debub Omo Zone",
+        client: "SNNPR Pastoral & Special Support Affairs Coordination Bureau",
+        period: "2021",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 357,535.00",
+        tor: "TOR-C1, C3, C5, C6, C8 | TOR-E2, E10",
+        deliverables: [
+          "Deployed Vertical Electrical Sounding (VES) to map overburden thickness and basement anomalies, pinpointing 3 deep borehole drilling coordinates.",
+          "Compiled VES inversion curves, geological cross-sections, and deep drilling BOQs."
+        ]
+      },
+      {
+        id: 35,
+        title: "Water Well Drilling Supervision & Contract Administration at Worabe University",
+        category: "Urban & Institutional WS&S",
+        region: "Central Ethiopia",
+        location: "Worabe Town, Silte Zone",
+        client: "Worabe University",
+        period: "2020",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 247,968.75/month",
+        tor: "TOR-C1, C6, C8, C9, C10, C12, C16 | TOR-E2, E3, E4, E5, E7, E8, E10",
+        deliverables: [
+          "Supervised mechanical drilling, open-hole geophysical logging, gravel-pack installation, and multi-rate step-drawdown pumping tests for university water supply.",
+          "Administered drilling contracts, verified payment certificates, and delivered an institutional well asset & O&M database."
+        ]
+      },
+      {
+        id: 36,
+        title: "Water Well Drilling Supervision and Contract Administration Project (Wolaita Zone Community Service)",
+        category: "Urban & Institutional WS&S",
+        region: "South Ethiopia",
+        location: "Wolaita-Sodo, Bodity, Gununo & Bale Towns (4 Woredas of Wolaita Zone)",
+        client: "Wolaita-Sodo University",
+        period: "2020",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 241,284.38/month (6 Months)",
+        tor: "TOR-C1, C2, C4, C5, C6, C9 | TOR-E2, E5, E7, E8, E9, E10",
+        deliverables: [
+          "Supervised community service well drilling across four woredas, validating potability against WHO and CES-58 standards.",
+          "Mentored junior geologists in formation logging, geophysical log review, and pumping test execution."
+        ]
+      },
+      {
+        id: 37,
+        title: "Feasibility Study and Preliminary & Detail Engineering Design for Bena-Hammer Multi-Kebeles Rural WS&S Project",
+        category: "Irrigation & CR-WaSH",
+        region: "South Ethiopia",
+        location: "Hammer (35 Kebeles & 3 Towns) & Benatsemay (30 Kebeles & 4 Towns), South Omo Zone",
+        client: "SNNPRS Water Mine and Energy Development Bureau",
+        period: "2019",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 10,705,272.00 (Serving 164,409 Residents)",
+        tor: "TOR-C1, C2, C3, C4, C5, C6, C8, C9, C10, C12, C14 | TOR-E2, E3, E4, E5, E7, E8, E9, E10",
+        deliverables: [
+          "Led regional groundwater potential assessment across 65 rural kebeles and 7 towns (Demeka, Turmi, Aeribore, Keyafer, Kako, Brile, Aludba).",
+          "Executed fracture network mapping, watershed water balance budgeting, BOQ formulation, and woreda capacity building."
+        ]
+      },
+      {
+        id: 38,
+        title: "Feasibility Study and Design for Twenty (20) Town Water Supply, Sanitation and Hygiene Projects",
+        category: "Urban & Institutional WS&S",
+        region: "South Ethiopia",
+        location: "Gorche, Bokaso, Manicha, Bule, Andida, Bedessa, Birbir, Wache, Hombicha, Gunchire, Damboya, Hadero, Etika/Sheko, Yuti, Shasha, Warr, Kakamo, Gurura & Kalachida",
+        client: "SNNPRS Water Mine and Energy Development Bureau",
+        period: "2016–2017",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 15,567,780.00 (20-Town Urban Cluster)",
+        tor: "TOR-C1, C2, C3, C6, C8, C11, C14 | TOR-E2, E4, E5, E8, E10",
+        deliverables: [
+          "Formulated large-scale urban cluster engineering files detailing hydrogeochemical profiles, aquifer characterization, and production well designs.",
+          "Modeled multi-year sustainable abstraction thresholds using Theis and Cooper-Jacob methods and compiled technical bid evaluation reports."
+        ]
+      },
+      {
+        id: 39,
+        title: "Feasibility Study and Design for 18 Towns' Water Supply, Sanitation and Hygiene Projects",
+        category: "Urban & Institutional WS&S",
+        region: "South Ethiopia",
+        location: "Mosito, Jajura, Angacha, Doyogena, Selamber, Leha, Imeka, Metser, Segen, Karat, Hawariat, Lera, Bonko, Cheldele, Gotiti, Dissakera, Duzi & Bachuma-Biftu",
+        client: "SNNPRS Water Mine and Energy Development Bureau",
+        period: "2017",
+        role: "Senior Hydrogeological Specialist",
+        value: "ETB 14,604,880.00 (18-Town Urban Cluster)",
+        tor: "TOR-C1, C2, C3, C6, C8, C10, C12, C14 | TOR-E2, E3, E4, E5, E8, E10",
+        deliverables: [
+          "Evaluated structural boundary geology and aquifer vulnerability classifications to protect high-yield municipal zones in complex geological terrain.",
+          "Designed municipal boreholes, prepared technical bid evaluation reports, and delivered an 18-town groundwater database."
+        ]
+      },
+
+      // #40 - #54: 15 QCBS RFP Appraisals (GWPA Groups 1, 2, 3)
+      ...[
+        { id: 40, area: "Mota-Mekaneselam Area, Amhara Region (Group 1 — Lot 1)", region: "Amhara", bids: "2 International Proposals", focus: "Hard-rock fractured aquifer mapping, VES geophysical arrays, and exploratory deep well supervision against WB ESF criteria." },
+        { id: 41, area: "Jerer Area, Somali Region (Group 1 — Lot 2)", region: "Somali", bids: "4 Specialized Technical Bids", focus: "Deep sandstone aquifer exploration in hyper-arid pastoral settings and pumping test frameworks for recharge bounds." },
+        { id: 42, area: "Woito Area (Upper Omo Basin), SNNP Region (Group 1 — Lot 3)", region: "South Ethiopia", bids: "4 Detailed Technical Proposals", focus: "Lineament mapping techniques for volcanic rift zones, aquifer geometry profiles, and co-authoring the Technical Evaluation Report (TER)." },
+        { id: 43, area: "Asasa-Bokoji-Arsi Robe-Gololcha Area, Oromia Region (Group 1 — Lot 4)", region: "Oromia", bids: "3 Competitive Bidding Packages", focus: "Thick volcanic and sedimentary aquifer sequences, deep VES data interpretation, and technical passing threshold compliance." },
+        { id: 44, area: "Upper Bilate Catchment, SNNP Region (Group 1 — Lot 5)", region: "South Ethiopia", bids: "4 Multi-Disciplinary Proposals", focus: "Intensive Main Ethiopian Rift sub-basin mapping, hydrogeochemical tracking for geothermal impacts, and monitoring well placement." },
+        { id: 45, area: "Abaya-Chamo Area (Group 2 — Lot 1)", region: "South Ethiopia", bids: "5 Technical Proposals", focus: "Extensive lacustrine and fault-controlled aquifer systems, geophysical line profiles, and key expert personnel vetting." },
+        { id: 46, area: "Ataye-Shewa Robit Area (Group 2 — Lot 2)", region: "Amhara", bids: "3 Engineering Consultant Dossiers", focus: "High-risk tectonic rift-margin alluvial fans, alluvial thickness tracking, BOQ verification, and World Bank No-Objection clearance." },
+        { id: 47, area: "Gewane-Adaytu Area (Group 2 — Lot 3)", region: "Afar", bids: "4 Complex Bids", focus: "Hyper-arid Afar rift-floor domains, exploration methods for highly saline aquifer environments, and safeguarding VfM." },
+        { id: 48, area: "Gimbo-Chena Area (Group 2 — Lot 4)", region: "Southwest Ethiopia", bids: "5 Distinct Consultancies", focus: "High-rainfall, deeply weathered basement terrain, remote sensing lineament mapping, and international key expert benchmarking." },
+        { id: 49, area: "Weito-Upper Omo Area (Group 2 — Lot 5)", region: "South Ethiopia", bids: "8 Competing Proposals", focus: "Large-scale regional cluster targeting complex multi-aquifer blocks; enforced multi-tiered scoring equity between domestic and foreign bidders." },
+        { id: 50, area: "Lower Omo Area (Group 3 — Lot 1)", region: "South Ethiopia", bids: "7 Competitive RFPs", focus: "Transboundary basin sedimentary formations, mud-rotary drilling rig capacity checks, and World Bank ESF compliance." },
+        { id: 51, area: "Yirgalem Area (Group 3 — Lot 2)", region: "Sidama", bids: "6 Detailed Engineering Submissions", focus: "Localized fractured volcanic aquifers with high municipal/rural supply demands, step-drawdown test methods, and BOQ arithmetic audits." },
+        { id: 52, area: "Shone Area (Group 3 — Lot 3)", region: "Central Ethiopia", bids: "7 Technical Proposals", focus: "Thick ignimbrite and basaltic layers with acute drought vulnerabilities; gravel pack and screen slot calculations against fine sand inflow." },
+        { id: 53, area: "Humera-Qafta Area (Group 3 — Lot 4)", region: "National", bids: "6 Complex International Bids", focus: "Multi-layer sedimentary and metamorphic boundary aquifers, deep geoelectrical sounding parameters, and drilling rig mobilization schedules." },
+        { id: 54, area: "Metema-Chilga Area (Group 3 — Lot 5)", region: "Amhara", bids: "4 Framework Proposals", focus: "Fractured basalt blocks and interbeds along regional boundaries; structural boundary leak methodologies and audit-ready TERs." }
+      ].map(item => ({
+        id: item.id,
+        title: `Technical Evaluation & QCBS RFP Appraisal — ${item.area}`,
+        category: "QCBS Procurement Appraisals",
+        region: item.region,
+        location: item.area,
+        client: "Ministry of Water and Energy (MoWE) — World Bank (IDA) HoA-GW4RP",
+        period: "2024–2025",
+        role: "Senior Hydrogeologist & Lead Technical Evaluator",
+        value: `QCBS Evaluation (${item.bids}) • Part of 72-RFP / 126-Test-Well GWPA Program`,
+        tor: "TOR-C6, C8, C9 | TOR-E7, E8, E9, E10",
+        deliverables: [
+          `Evaluated ${item.bids} under World Bank Procurement Regulations for IPF Borrowers (QCBS 70–80% technical weighting).`,
+          item.focus,
+          "Co-authored audit-ready Technical Evaluation Reports (TERs), verified arithmetic BOQ integrity, and cleared World Bank No-Objection reviews."
+        ]
+      })),
+
+      // #55 - #70: 16 RPS Yield Verification, Water Quality Validation & QA/QC Audits (2024-2026)
+      ...[
+        { id: 55, name: "Jemu RPS", woreda: "Menit Shasha Woreda", region: "Southwest Ethiopia" },
+        { id: 56, name: "Felka RPS", woreda: "Ateto Ulo Woreda", region: "Central Ethiopia" },
+        { id: 57, name: "Limat RPS", woreda: "Mirab Abaya Woreda", region: "South Ethiopia" },
+        { id: 58, name: "Kencho RPS", woreda: "Uba Debre Tsehay Woreda", region: "South Ethiopia" },
+        { id: 59, name: "Beto RPS", woreda: "Uba Debre Tsehay Woreda", region: "South Ethiopia" },
+        { id: 60, name: "Mermero RPS", woreda: "Teltele-Borena Woreda", region: "Oromia" },
+        { id: 61, name: "Oligabissa-Cholkassa RPS", woreda: "Yabelo-Borena Woreda", region: "Oromia" },
+        { id: 62, name: "Qaxe-Kafera RPS", woreda: "Arero-Borena Woreda", region: "Oromia" },
+        { id: 63, name: "Haralo RPS", woreda: "Dire-Borena Woreda", region: "Oromia" },
+        { id: 64, name: "Guchi-Badiya RPS", woreda: "Guchi-Borena Woreda", region: "Oromia" },
+        { id: 65, name: "Baha RPS", woreda: "Miyo-Borena Woreda", region: "Oromia" },
+        { id: 66, name: "Liso RPS", woreda: "Dilo-Borena Woreda", region: "Oromia" },
+        { id: 67, name: "Enjiro RPS", woreda: "Geladi Woreda", region: "Somali" },
+        { id: 68, name: "Qorile RPS", woreda: "Danot Woreda", region: "Somali" },
+        { id: 69, name: "Qudhaq Dhalan RPS", woreda: "Danot Woreda", region: "Somali" },
+        { id: 70, name: "Emmino Medium Size RPS", woreda: "Elidar Woreda", region: "Afar" }
+      ].map(item => ({
+        id: item.id,
+        title: `Borehole Yield Verification, Water Quality Validation, Study, Design & Supervision for ${item.name}`,
+        category: "Rural Piped Systems (RPS)",
+        region: item.region,
+        location: `${item.woreda}, ${item.region} Region`,
+        client: "Ministry of Water and Energy (MoWE-HoA-GW4RP) — World Bank Financed",
+        period: "2024–2026",
+        role: "Senior Hydrogeologist as Appraiser and QA/QC Auditor",
+        value: "16/30 RPS Cluster • World Bank IDA",
+        tor: "TOR-C1, C2, C3, C6, C8, C9, C10 | TOR-E6, E7, E8, E9",
+        deliverables: [
+          "Appraised regional hydrogeological datasets, baseline sub-basin maps, downhole geophysical logs (Gamma Ray, SP, Resistivity), and downhole camera inspection footage.",
+          "Directed mathematical interpretation of step-drawdown, constant-rate, and recovery pumping tests to confirm pump installation depths and safe sustainable yields.",
+          "Audited physicochemical and microbiological water quality (Piper diagrams, SAR) against WHO, USEPA, and CES-58 standards and optimized electro-mechanical BOQs."
+        ]
+      })),
+
+      // #71 - #122: 52 Medium-Sized RPS Technical Appraisals (2025-2026)
+      ...[
+        { id: 71, name: "Mugayo RPS", woreda: "Liben", region: "Oromia" },
+        { id: 72, name: "Haya Anani RPS", woreda: "Liben", region: "Oromia" },
+        { id: 73, name: "Shamule Shida RPS", woreda: "Gelan", region: "Oromia" },
+        { id: 74, name: "Dango RPS", woreda: "Gelan", region: "Oromia" },
+        { id: 75, name: "Teramo Huluko RPS", woreda: "Guna", region: "Oromia" },
+        { id: 76, name: "Nano Hecho RPS", woreda: "Guna", region: "Oromia" },
+        { id: 77, name: "Hardim Rural RPS", woreda: "Guba Koricha", region: "Oromia" },
+        { id: 78, name: "Oda Anani RPS", woreda: "Guba Koricha", region: "Oromia" },
+        { id: 79, name: "Faduni RPS", woreda: "Bildigelu", region: "Benishangul-Gumuz" },
+        { id: 80, name: "Abulgode RPS", woreda: "Bildigelu", region: "Benishangul-Gumuz" },
+        { id: 81, name: "Sherkole RPS", woreda: "Homosha", region: "Benishangul-Gumuz" },
+        { id: 82, name: "Alfashir RPS", woreda: "Homosha", region: "Benishangul-Gumuz" },
+        { id: 83, name: "Butiji Gidami RPS", woreda: "Gidami", region: "Oromia" },
+        { id: 84, name: "Kumbabi Shapi RPS", woreda: "Gidami", region: "Oromia" },
+        { id: 85, name: "Chesiga BH RPS", woreda: "Homosha", region: "Benishangul-Gumuz" },
+        { id: 86, name: "Ganda-Nura RPS", woreda: "Dire-Tiyara", region: "Harari" },
+        { id: 87, name: "Harunta RPS", woreda: "Dobaweyn", region: "Somali" },
+        { id: 88, name: "El-qur RPS", woreda: "Qadadumo", region: "Somali" },
+        { id: 89, name: "El-deer RPS", woreda: "Qadadumo", region: "Somali" },
+        { id: 90, name: "New Omorate RPS", woreda: "Dassanech", region: "South Ethiopia" },
+        { id: 91, name: "Mermerti RPS", woreda: "Dassanech", region: "South Ethiopia" },
+        { id: 92, name: "Girara RPS", woreda: "Hobicha", region: "South Ethiopia" },
+        { id: 93, name: "Korga Geramo RPS", woreda: "Mirab Abaya", region: "South Ethiopia" },
+        { id: 94, name: "Kencho RPS (Debretsehay)", woreda: "Debretsehay", region: "South Ethiopia" },
+        { id: 95, name: "Gole Aden RPS", woreda: "Hasaliso", region: "Dire Dawa" },
+        { id: 96, name: "Gedenser RPS", woreda: "Hasaliso", region: "Dire Dawa" },
+        { id: 97, name: "Gerbe Aneno RPS", woreda: "Jeldessa", region: "Dire Dawa" },
+        { id: 98, name: "Debele RPS", woreda: "Jeldessa", region: "Dire Dawa" },
+        { id: 99, name: "Gogjingior RPS", woreda: "Gog", region: "Gambela" },
+        { id: 100, name: "Otiel RPS", woreda: "Gog", region: "Gambela" },
+        { id: 101, name: "Joru RPS", woreda: "Dima", region: "Gambela" },
+        { id: 102, name: "Gadu RPS", woreda: "Dima", region: "Gambela" },
+        { id: 103, name: "Pagak BH RPS", woreda: "Lare", region: "Gambela" },
+        { id: 104, name: "Pulpham BH RPS", woreda: "Lare", region: "Gambela" },
+        { id: 105, name: "Bure-Biey RPS", woreda: "Wantawa", region: "Gambela" },
+        { id: 106, name: "Youwuol RPS", woreda: "Wantawa", region: "Gambela" },
+        { id: 107, name: "Gobera RPS", woreda: "Arboba", region: "Amhara" },
+        { id: 108, name: "Dibe 02 Kebele RPS", woreda: "Arboba", region: "Amhara" },
+        { id: 109, name: "Workadino RPS", woreda: "Abergele", region: "Amhara" },
+        { id: 110, name: "Tsana RPS", woreda: "Abergele", region: "Amhara" },
+        { id: 111, name: "Digdigit RPS", woreda: "Beyeda", region: "Amhara" },
+        { id: 112, name: "Luwari RPS", woreda: "Beyeda", region: "Amhara" },
+        { id: 113, name: "Chandiba RPS", woreda: "Chilga", region: "Amhara" },
+        { id: 114, name: "Chonchok RPS", woreda: "Chilga", region: "Amhara" },
+        { id: 115, name: "Das Gundo RPS", woreda: "Metema", region: "Amhara" },
+        { id: 116, name: "Shifa RPS", woreda: "Metema", region: "Amhara" },
+        { id: 117, name: "Adimehret RPS", woreda: "Telemt", region: "Amhara" },
+        { id: 118, name: "Merew Maygasa RPS", woreda: "Telemt", region: "Amhara" },
+        { id: 119, name: "Girifo RPS", woreda: "Bidu", region: "Afar" },
+        { id: 120, name: "Dichota RPS", woreda: "Elider", region: "Afar" },
+        { id: 121, name: "Dagabana-Sekoyita RPS", woreda: "Dubti", region: "Afar" },
+        { id: 122, name: "Additional Medium-Sized Multi-Site RPS Cluster (7 Schemes incl. Gelana)", woreda: "Kembata-Tembaro (2), Muhur Akilil (1), Maji (2), Masha (2)", region: "Central Ethiopia" }
+      ].map(item => ({
+        id: item.id,
+        title: item.id === 122
+          ? item.name
+          : `${item.name} — Technical Appraisal (Feasibility, Detailed Design & Drilling Supervision)`,
+        category: "Rural Piped Systems (RPS)",
+        region: item.region,
+        location: item.id === 122
+          ? `${item.woreda} — Central & Southwest Ethiopia`
+          : `${item.woreda} Woreda, ${item.region}`,
+        client: "Ministry of Water and Energy (MoWE) — World Bank-Financed HoA-GW4RP",
+        period: "2025–2026",
+        role: "Senior Hydrogeologist / Technical Appraiser",
+        value: "58-RPS National Portfolio • World Bank POM Compliant",
+        tor: "TOR-C1, C2, C3, C6, C8, C9, C10 | TOR-E6, E7, E8, E9",
+        deliverables: [
+          "Conducted technical appraisal of Feasibility Studies, Detailed Engineering Designs, Well Drilling Supervision, and Contract Administration Reports.",
+          "Validated inverted Vertical Electrical Sounding (VES) geophysical profiles, site-selection triangulation, and conceptual 3D hydrogeological/recharge models.",
+          "Audited well development, pumping test hydraulics, downhole camera diagnostics, ESMP/GBV safeguard screenings, and MoWE/POM compliance."
+        ]
+      }))
+    ];
+
+    // State Management
+    let state = {
+      search: "",
+      category: "ALL",
+      region: "ALL",
+      view: "cards", // "cards" | "table"
+      visibleLimit: 18
+    };
+
+    // DOM Elements
+    const cardsContainer = document.getElementById("cardsContainer");
+    const tableContainer = document.getElementById("tableContainer");
+    const tableBody = document.getElementById("tableBody");
+    const visibleCountEl = document.getElementById("visibleCount");
+    const remainingCountEl = document.getElementById("remainingCount");
+    const paginationControls = document.getElementById("paginationControls");
+    const loadMoreBtn = document.getElementById("loadMoreBtn");
+    const showAllBtn = document.getElementById("showAllBtn");
+    const emptyState = document.getElementById("emptyState");
+    const searchInput = document.getElementById("projectSearch");
+    const clearSearchBtn = document.getElementById("clearSearchBtn");
+    const regionFilter = document.getElementById("regionFilter");
+    const categoryPills = document.querySelectorAll(".cat-pill");
+    const gridViewBtn = document.getElementById("gridViewBtn");
+    const tableViewBtn = document.getElementById("tableViewBtn");
+
+    // Category Badge Color Helper
+    function getCategoryStyle(category) {
+      switch (category) {
+        case "Flagship & National Standards":
+          return "bg-navy text-white";
+        case "Rural Piped Systems (RPS)":
+          return "bg-tealHydro/10 text-tealHydro border border-tealHydro/20";
+        case "QCBS Procurement Appraisals":
+          return "bg-amber-500/10 text-amber-800 border border-amber-500/25";
+        case "Urban & Institutional WS&S":
+          return "bg-sky-500/10 text-sky-800 border border-sky-500/25";
+        case "Irrigation & CR-WaSH":
+          return "bg-emerald-500/10 text-emerald-800 border border-emerald-500/25";
+        default:
+          return "bg-slate-100 text-slate-700";
+      }
+    }
+
+    // Filter Logic
+    function getFilteredProjects() {
+      const q = state.search.trim().toLowerCase();
+      return PROJECTS.filter(p => {
+        const matchesCat = state.category === "ALL" || p.category === state.category;
+        const matchesReg = state.region === "ALL" || p.region === state.region;
+        if (!matchesCat || !matchesReg) return false;
+        if (!q) return true;
+
+        const idTag = `#${p.id}`;
+        const haystack = [
+          idTag,
+          String(p.id),
+          p.title,
+          p.category,
+          p.region,
+          p.location,
+          p.client,
+          p.role,
+          p.period,
+          p.value,
+          p.tor,
+          ...p.deliverables
+        ].join(" ").toLowerCase();
+
+        return haystack.includes(q);
+      });
+    }
+
+    // Render Directory
+    function renderProjects() {
+      const filtered = getFilteredProjects();
+      const total = filtered.length;
+      const toShow = filtered.slice(0, state.visibleLimit);
+
+      visibleCountEl.textContent = total;
+      clearSearchBtn.classList.toggle("hidden", state.search.length === 0);
+
+      if (total === 0) {
+        emptyState.classList.remove("hidden");
+        cardsContainer.classList.add("hidden");
+        tableContainer.classList.add("hidden");
+        paginationControls.classList.add("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+
+      // Render Cards
+      cardsContainer.innerHTML = toShow.map(p => `
+        <article onclick="openProjectModal(${p.id})" class="group cursor-pointer rounded-2xl bg-white border border-slate-200 hover:border-tealHydro p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-navy text-white font-mono-tech text-xs font-bold">#${p.id}</span>
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold ${getCategoryStyle(p.category)}">${p.category}</span>
+            </div>
+            <h3 class="font-bold text-navy text-base leading-snug group-hover:text-tealHydro transition-colors line-clamp-2">
+              ${p.title}
+            </h3>
+            <div class="mt-3 space-y-1.5 text-xs text-slate-600">
+              <div class="flex items-start gap-1.5">
+                <svg class="w-3.5 h-3.5 text-tealHydro mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                <span class="line-clamp-1">${p.location}</span>
+              </div>
+              <div class="flex items-start gap-1.5">
+                <svg class="w-3.5 h-3.5 text-tealHydro mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                <span class="line-clamp-1">${p.client}</span>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-slate-500 line-clamp-2 leading-relaxed">
+              ${p.deliverables[0]}
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+            <span class="font-mono-tech text-slate-500">${p.period}</span>
+            <span class="font-semibold text-tealHydro group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-1">
+              <span>Inspect Record</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </span>
+          </div>
+        </article>
+      `).join("");
+
+      // Render Compact Table
+      tableBody.innerHTML = toShow.map(p => `
+        <tr onclick="openProjectModal(${p.id})" class="cursor-pointer hover:bg-sand/50 transition-colors">
+          <td class="py-3.5 px-4 font-mono-tech font-bold text-navy">#${p.id}</td>
+          <td class="py-3.5 px-4">
+            <div class="font-semibold text-navy hover:text-tealHydro">${p.title}</div>
+            <div class="text-xs text-slate-500 mt-0.5 sm:hidden">${p.location} • ${p.period}</div>
+          </td>
+          <td class="py-3.5 px-4 hidden md:table-cell">
+            <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold whitespace-nowrap ${getCategoryStyle(p.category)}">${p.category}</span>
+          </td>
+          <td class="py-3.5 px-4 text-xs text-slate-600 hidden sm:table-cell">${p.location}</td>
+          <td class="py-3.5 px-4 font-mono-tech text-xs text-slate-500 whitespace-nowrap hidden lg:table-cell">${p.period}</td>
+          <td class="py-3.5 px-4 text-right">
+            <button type="button" class="px-3 py-1.5 rounded-lg bg-tealHydro/10 text-tealHydro hover:bg-tealHydro hover:text-white text-xs font-semibold transition-colors">
+              View
+            </button>
+          </td>
+        </tr>
+      `).join("");
+
+      // Toggle Active View Container
+      if (state.view === "cards") {
+        cardsContainer.classList.remove("hidden");
+        tableContainer.classList.add("hidden");
+      } else {
+        cardsContainer.classList.add("hidden");
+        tableContainer.classList.remove("hidden");
+      }
+
+      // Pagination Visibility
+      const remaining = total - toShow.length;
+      if (remaining > 0) {
+        paginationControls.classList.remove("hidden");
+        remainingCountEl.textContent = remaining;
+      } else {
+        paginationControls.classList.add("hidden");
+      }
+    }
+
+    // Modal Logic
+    const projectModal = document.getElementById("projectModal");
+    function openProjectModal(id) {
+      const p = PROJECTS.find(item => item.id === id);
+      if (!p) return;
+
+      document.getElementById("modalId").textContent = `#${p.id}`;
+      document.getElementById("modalCategory").textContent = p.category;
+      document.getElementById("modalPeriod").textContent = p.period;
+      document.getElementById("modalTitle").textContent = p.title;
+      document.getElementById("modalClient").textContent = p.client;
+      document.getElementById("modalLocation").textContent = p.location;
+      document.getElementById("modalRole").textContent = p.role;
+      document.getElementById("modalValue").textContent = p.value;
+      document.getElementById("modalTor").textContent = p.tor;
+
+      document.getElementById("modalDeliverables").innerHTML = p.deliverables.map(d => `
+        <li class="flex items-start gap-2.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-tealHydro mt-2 shrink-0"></span>
+          <span>${d}</span>
+        </li>
+      `).join("");
+
+      projectModal.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("closeModalBtn").addEventListener("click", closeProjectModal);
+    document.getElementById("closeModalFooterBtn").addEventListener("click", closeProjectModal);
+    projectModal.addEventListener("click", (e) => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !projectModal.classList.contains("hidden")) {
+        closeProjectModal();
+      }
+    });
+
+    // Search & Filter Event Listeners
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      state.visibleLimit = 24;
+      renderProjects();
+    });
+
+    clearSearchBtn.addEventListener("click", () => {
+      state.search = "";
+      searchInput.value = "";
+      state.visibleLimit = 18;
+      renderProjects();
+    });
+
+    regionFilter.addEventListener("change", (e) => {
+      state.region = e.target.value;
+      state.visibleLimit = 24;
+      renderProjects();
+    });
+
+    categoryPills.forEach(pill => {
+      pill.addEventListener("click", () => {
+        categoryPills.forEach(btn => {
+          btn.classList.remove("bg-navy", "text-white", "shadow-sm");
+          btn.classList.add("bg-white", "text-charcoal", "border", "border-slate-200");
+        });
+        pill.classList.remove("bg-white", "text-charcoal", "border", "border-slate-200");
+        pill.classList.add("bg-navy", "text-white", "shadow-sm");
+
+        state.category = pill.dataset.cat;
+        state.visibleLimit = 24;
+        renderProjects();
+      });
+    });
+
+    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      state.search = "";
+      state.category = "ALL";
+      state.region = "ALL";
+      state.visibleLimit = 18;
+      searchInput.value = "";
+      regionFilter.value = "ALL";
+      categoryPills.forEach((btn, idx) => {
+        if (idx === 0) {
+          btn.classList.remove("bg-white", "text-charcoal", "border", "border-slate-200");
+          btn.classList.add("bg-navy", "text-white", "shadow-sm");
+        } else {
+          btn.classList.remove("bg-navy", "text-white", "shadow-sm");
+          btn.classList.add("bg-white", "text-charcoal", "border", "border-slate-200");
+        }
+      });
+      renderProjects();
+    });
+
+    // View Toggles
+    gridViewBtn.addEventListener("click", () => {
+      state.view = "cards";
+      gridViewBtn.classList.add("bg-navy", "text-white", "shadow-sm");
+      gridViewBtn.classList.remove("text-slate-600");
+      tableViewBtn.classList.remove("bg-navy", "text-white", "shadow-sm");
+      tableViewBtn.classList.add("text-slate-600");
+      renderProjects();
+    });
+
+    tableViewBtn.addEventListener("click", () => {
+      state.view = "table";
+      tableViewBtn.classList.add("bg-navy", "text-white", "shadow-sm");
+      tableViewBtn.classList.remove("text-slate-600");
+      gridViewBtn.classList.remove("bg-navy", "text-white", "shadow-sm");
+      gridViewBtn.classList.add("text-slate-600");
+      if (state.visibleLimit < 30) state.visibleLimit = 30;
+      renderProjects();
+    });
+
+    // Pagination Buttons
+    loadMoreBtn.addEventListener("click", () => {
+      state.visibleLimit += 24;
+      renderProjects();
+    });
+
+    showAllBtn.addEventListener("click", () => {
+      state.visibleLimit = PROJECTS.length;
+      renderProjects();
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    mobileMenuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+    });
+
+    // Copy Helper using execCommand fallback
+    function copyText(text, btn) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+        const toast = document.getElementById("toast");
+        toast.textContent = `Copied: ${text}`;
+        toast.classList.remove("hidden");
+        if (btn) {
+          const orig = btn.textContent;
+          btn.textContent = "Copied!";
+          setTimeout(() => { btn.textContent = orig; }, 1500);
+        }
+        setTimeout(() => toast.classList.add("hidden"), 2500);
+      } catch (err) {
+        console.error("Copy failed", err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Consultation Inquiry Form Handler
+    document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("senderName").value.trim();
+      const org = document.getElementById("senderOrg").value.trim();
+      const email = document.getElementById("senderEmail").value.trim();
+      const scope = document.getElementById("inquiryType").value;
+      const message = document.getElementById("inquiryMessage").value.trim();
+
+      const subject = encodeURIComponent(`[Hydrogeology Inquiry] ${scope} — ${org}`);
+      const body = encodeURIComponent(
+        `Dear Ato Fisseha Teka Hailu,\n\n` +
+        `Name / Title: ${name}\n` +
+        `Organization: ${org}\n` +
+        `Return Email: ${email}\n` +
+        `Engagement Scope: ${scope}\n\n` +
+        `Assignment Details:\n${message}\n\n` +
+        `Best regards,\n${name}`
+      );
+
+      document.getElementById("formStatus").textContent = "Opening your email client...";
+      window.location.href = `mailto:fishhydroge@gmail.com?subject=${subject}&body=${body}`;
+    });
+
+    // Initial Render
+    renderProjects();
+  </script>
+</body>
+</html>
